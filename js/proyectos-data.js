@@ -54,4 +54,13 @@ window.PROYECTOS = [
     repositorio: "",
     imagen: "/images/proyectos/misgastos.jpg",
   },
+  {
+    titulo: "Reserva automática de aquagym",
+    descripcion: "Las plazas de la clase de mi madre se agotan minutos después de abrirse. Este flujo de n8n en Docker reserva cada mañana en los primeros segundos y comprueba que la plaza queda confirmada. Resolví también los fallos del entorno: Docker pausado en reposo y el despertar programado de macOS.",
+    tecnologias: ["n8n", "Docker", "JavaScript", "API REST"],
+    fecha: "Nov 2026",
+    enlace: "",
+    repositorio: "",
+    imagen: "/images/proyectos/reserva-aquagym.jpg",
+  },
 ];
